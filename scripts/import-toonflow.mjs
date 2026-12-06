@@ -1,0 +1,119 @@
+#!/usr/bin/env node
+/**
+ * 把 Toonflow 插件市场解析包（58 个原生产物）导入成本市场的「目录条目」。
+ *
+ * 为什么要这一步：Toonflow 的四类插件是**别人家的运行时契约**
+ *   node → window.toonflowNodes[name]（浏览器 UMD）
+ *   tool → export default { validateConfig, createTools }（服务端 ESM）
+ *   ext  → defineExt(...)（Vue 组件工厂）
+ *   skill→ <name>/SKILL.md（这个我们能直接用）
+ * 前三种装进许愿台跑不起来，所以只上架成「仅目录」：能看、能查、能对比，
+ * 客户端会把安装按钮换成「仅目录」。技能包是标准 SKILL.md，正常可装。
+ *
+ * 产物：
+ *   market/toonflow/<type>/<identifier>.<ext>   原样拷贝（保留 SHA256 语义）
+ *   toonflow.json                               索引片段（build-index 会并进 index.json）
+ *
+ * 用法：
+ *   node scripts/import-toonflow.mjs
+ *   node scripts/import-toonflow.mjs --src "E:\AI逆向\Toonflow-插件市场解析"
+ */
+import fs from 'node:fs'
+import path from 'node:path'
+import crypto from 'node:crypto'
+import { fileURLToPath } from 'node:url'
+
+const HERE = path.dirname(fileURLToPath(import.meta.url))
+const ROOT = path.resolve(path.join(HERE, '..'))
+const args = process.argv.slice(2)
+const argOf = (k, d = '') => {
+  const i = args.indexOf(k)
+  return i >= 0 ? String(args[i + 1] ?? d) : d
+}
+const SRC = path.resolve(argOf('--src', 'E:\\AI逆向\\Toonflow-插件市场解析'))
+const OUT_DIR = path.join(ROOT, 'market', 'toonflow')
+const OUT_JSON = path.join(ROOT, 'toonflow.json')
+
+const EXT = {
+  node: '.umd.js',
+  tool: '.tool.js',
+  ext: '.ext.js',
+  skill: '.zip',
+  agent: '.zip',
+}
+
+function readJson(file) {
+  return JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, ''))
+}
+
+function main() {
+  const manifestFile = path.join(SRC, 'market', 'manifest.json')
+  if (!fs.existsSync(manifestFile)) throw new Error(`找不到 manifest：${manifestFile}`)
+  const manifest = readJson(manifestFile)
+  const list = Array.isArray(manifest.plugins) ? manifest.plugins : []
+  if (!list.length) throw new Error('manifest 里没有 plugins')
+
+  const items = []
+  const missing = []
+  const copies = []
+  for (const p of list) {
+    const type = String(p.type || '').toLowerCase()
+    if (!EXT[type]) continue
+    const identifier = String(p.identifier || '').trim()
+    if (!identifier) continue
+    const relArtifact = String(p.artifact?.localPath || '').replace(/\\/g, '/')
+    const absArtifact = path.join(SRC, relArtifact)
+    if (!relArtifact || !fs.existsSync(absArtifact)) {
+      missing.push(`${type}/${identifier}：${relArtifact || '（没写 localPath）'}`)
+      continue
+    }
+    const destRel = `market/toonflow/${type}/${identifier}${EXT[type]}`
+    const destAbs = path.join(ROOT, destRel)
+    fs.mkdirSync(path.dirname(destAbs), { recursive: true })
+    fs.copyFileSync(absArtifact, destAbs)
+    const buf = fs.readFileSync(destAbs)
+    const sha256 = crypto.createHash('sha256').update(buf).digest('hex')
+    copies.push(`${destRel}  ${(buf.length / 1024).toFixed(0)}KB`)
+
+    const desc = String(p.desc || '').trim()
+    items.push({
+      id: `tf-${type}-${identifier}`,
+      type,
+      name: identifier,
+      displayName: String(p.marketName || identifier),
+      version: String(p.version || '0.0.0'),
+      description: desc,
+      descriptionZh: desc,
+      author: String(p.supplier || ''),
+      homepage: 'https://github.com/HBAI-Ltd/Toonflow-app',
+      tags: ['Toonflow', ...(Array.isArray(p.tags) ? p.tags.map(String) : [])].slice(0, 8),
+      // 技能包是标准 SKILL.md，我们宿主能直接用；其余三类是 Toonflow 契约，只当目录
+      ...(type === 'skill' ? {} : { engine: 'toonflow' }),
+      path: destRel,
+      sha256,
+      size: buf.length,
+      updatedAt: p.creationTime ? new Date(Number(p.creationTime)).toISOString().slice(0, 10) : '',
+    })
+  }
+
+  const out = {
+    schema: 1,
+    name: 'Toonflow 插件目录（导入）',
+    generatedAt: new Date().toISOString(),
+    source: 'https://github.com/HBAI-Ltd/Toonflow-app 官方市场，解析包见 E:\\AI逆向\\Toonflow-插件市场解析',
+    counts: items.reduce((m, it) => ({ ...m, [it.type]: (m[it.type] || 0) + 1 }), {}),
+    items,
+  }
+  fs.writeFileSync(OUT_JSON, `${JSON.stringify(out, null, 2)}\n`, 'utf8')
+
+  console.log(`导入 ${items.length} 个：`)
+  for (const [t, n] of Object.entries(out.counts)) console.log(`  ${t.padEnd(5)} ${n}`)
+  console.log(`产物落在 ${OUT_DIR}`)
+  console.log(`索引片段 ${OUT_JSON}`)
+  if (missing.length) {
+    console.log(`\n⚠ ${missing.length} 个没找到产物：`)
+    for (const m of missing) console.log(`  - ${m}`)
+  }
+}
+
+main()

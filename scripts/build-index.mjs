@@ -101,6 +101,28 @@ function main() {
     })
   }
 
+  // Toonflow 目录条目（toonflow.json 里的 path 是仓库内相对路径）：
+  // 这里换成绝对 url + 现算的 sha256/size —— 索引里的哈希一律自己算，不信来源。
+  let tfp = { items: [] }
+  try {
+    tfp = JSON.parse(fs.readFileSync(path.join(ROOT, 'toonflow.json'), 'utf8').replace(/^\uFEFF/, ''))
+  } catch { /* 没导入过就算了 */ }
+  for (const it of (Array.isArray(tfp.items) ? tfp.items : [])) {
+    const rel = String(it.path || '').replace(/\\/g, '/')
+    if (!rel || !it.id) continue
+    const abs = path.join(ROOT, rel)
+    if (!fs.existsSync(abs)) { skipped.push(`${it.id}（产物不存在：${rel}）`); continue }
+    const buf = fs.readFileSync(abs)
+    const url = BASE ? `${BASE}/${rel.split('/').map(encodeURIComponent).join('/')}` : ''
+    const { path: _drop, ...rest } = it
+    items.push({
+      ...rest,
+      url,
+      sha256: crypto.createHash('sha256').update(buf).digest('hex'),
+      size: buf.length,
+    })
+  }
+
   items.sort((a, b) => a.id.localeCompare(b.id))
 
   // 联邦索引：collect.mjs 从别家市场拉回来的条目（external.json）。
@@ -145,6 +167,7 @@ function main() {
       ...(it.curated ? { curated: true } : {}),
       ...(it.updatedAt ? { updatedAt: it.updatedAt } : {}),
       ...(it.source ? { source: it.source } : {}),
+      ...(it.engine ? { engine: it.engine } : {}),
     })),
   }
   fs.writeFileSync(LITE_FILE, `${JSON.stringify(lite, null, 2)}\n`, 'utf8')
