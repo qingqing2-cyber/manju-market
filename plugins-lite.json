@@ -16,8 +16,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/ext/extscriptEpisodes.ext.js",
-      "sha256": "99466845cc29cf327693fb617978446e3eaec8d900b297e7fdd42a03e41c7eed",
-      "size": 1706129,
+      "sha256": "8053eaff36fe190cec0dd25db1297533df51125b3a4a2d072abea68e2486d519",
+      "size": 1706053,
       "updatedAt": "2026-11-08",
       "engine": "toonflow"
     },
@@ -34,27 +34,9 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/ext/html-preview.ext.js",
-      "sha256": "a799211dfcf1d93fa85634bc0f83c72b1eedfbddaadff1fa8a0ee291f7b2b8d2",
-      "size": 94477,
+      "sha256": "721ed2d41cffb08774d82e624ded092c2a793bbf3ad10973da9dcbbca812def9",
+      "size": 94421,
       "updatedAt": "2026-11-30",
-      "engine": "toonflow"
-    },
-    {
-      "id": "tf-node-本地comfyui视频生成",
-      "type": "node",
-      "name": "本地comfyui视频生成",
-      "displayName": "ComfyUI 本地工作流",
-      "version": "0.12.12",
-      "description": "本地ComfyUI 工作流节点插件，设置好参数，点运行可直接拉起本地comfyui自动运行。它将本地或局域网中的 ComfyUI 接入 Toonflow，让用户直接在画布中选择工作流、编写提示词、连接参考素材、调整参数并运行生成任务。可用于图片生成、图片编辑、视频生成和音频生成等场景，具体能力由导入的工作流及本地安装的模型决定。",
-      "descriptionZh": "本地ComfyUI 工作流节点插件，设置好参数，点运行可直接拉起本地comfyui自动运行。它将本地或局域网中的 ComfyUI 接入 Toonflow，让用户直接在画布中选择工作流、编写提示词、连接参考素材、调整参数并运行生成任务。可用于图片生成、图片编辑、视频生成和音频生成等场景，具体能力由导入的工作流及本地安装的模型决定。",
-      "author": "Manisen",
-      "tags": [
-        "Toonflow"
-      ],
-      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/%E6%9C%AC%E5%9C%B0comfyui%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90.umd.js",
-      "sha256": "07d6126f36a8d8a11098b75795eb7b4f4f12e4026ac0e007d3bec7f7961abe40",
-      "size": 261080,
-      "updatedAt": "2026-11-11",
       "engine": "toonflow"
     },
     {
@@ -70,8 +52,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/batchConnect.umd.js",
-      "sha256": "c8a8640e0c8884fe58a74de431bc0f0d3eb5644918b7aa7f92392f547637636a",
-      "size": 168422,
+      "sha256": "e14282c373b8ed2b88b139780fa458761f0ee009f21e7156d7b33cd3650be8ba",
+      "size": 168353,
       "updatedAt": "2026-11-02",
       "engine": "toonflow"
     },
@@ -88,8 +70,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/batchDownload.umd.js",
-      "sha256": "e34bd592369dabb8ec2cd1d7e485d732b1b0b2e788c6fd83ec9d0e4cf900e36e",
-      "size": 287996,
+      "sha256": "bd968814ca7fff4672829804373ee96fe916e4cace3f5a540f1dc63f970672dc",
+      "size": 287876,
       "updatedAt": "2026-11-02",
       "engine": "toonflow"
     },
@@ -106,8 +88,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/batchRun.umd.js",
-      "sha256": "d080d3deda18e70e5a08ed9b298c91c4fd174c8e47b03913a496210b24273435",
-      "size": 179936,
+      "sha256": "5df81bd7929ee1b25e67271a0f4aaad31e75bcbf381e17f7442cc82d3602b307",
+      "size": 179866,
       "updatedAt": "2026-11-02",
       "engine": "toonflow"
     },
@@ -124,8 +106,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/characterStylingNode.umd.js",
-      "sha256": "c11c4c7a1452a07f83aa5496fd83600107b796cc832617835035269d462d37f5",
-      "size": 2992089,
+      "sha256": "246333bb3e5cdddd22a22be76ea43aab1658a7dc982f3c7ac082ae7baaf7a7c0",
+      "size": 2991996,
       "updatedAt": "2026-11-02",
       "engine": "toonflow"
     },
@@ -142,8 +124,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/depthCaptureNode.umd.js",
-      "sha256": "54e353659c97b4e47dedb5d4d326fa6255cd1af113a09eca648bf24b206da09e",
-      "size": 212121,
+      "sha256": "9a3758832a5f5fc91f867bf9fb6d7dae8f34ed0f99cf3d012ef7206c74862374",
+      "size": 212055,
       "updatedAt": "2026-10-13",
       "engine": "toonflow"
     },
@@ -160,8 +142,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/director3dNode.umd.js",
-      "sha256": "7878fdd1c8450cac52d7f3ff99eed9a91c48c29ab4a3e91188703158cd8ef3b5",
-      "size": 2371839,
+      "sha256": "6621e1fd6ff320e3566beb0c3f66d31c02e34dc083335bdc9cf5de0e94da5b73",
+      "size": 2370547,
       "updatedAt": "2026-11-24",
       "engine": "toonflow"
     },
@@ -178,8 +160,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/faceShieldNode.umd.js",
-      "sha256": "82fd3ed6e5e318446f6dfa842e4fe9bdf173fe5069f36c5f0b42643f5e92ad98",
-      "size": 595885,
+      "sha256": "e5ece3391718065d26879d8c22630d76b8c1e9bcf70dc74b5628fd52c1395d71",
+      "size": 595815,
       "updatedAt": "2026-11-11",
       "engine": "toonflow"
     },
@@ -196,8 +178,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/jinmingAudioNode.umd.js",
-      "sha256": "d777785dcdaf37c0103ec657bba28fb432381bfa5d7dc1563506c6020ffe7bf0",
-      "size": 576015,
+      "sha256": "591b7814f806667fd5d98e59e500132b522ba6d8f95705afbc781f355fdff3f4",
+      "size": 575922,
       "updatedAt": "2026-11-18",
       "engine": "toonflow"
     },
@@ -214,8 +196,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/jinmingImageNode.umd.js",
-      "sha256": "43109af050d1370ef3df41008dec1310dce76723349f1aa955b0bb6d47afebae",
-      "size": 1245649,
+      "sha256": "db5ed4642d6a97f745df940be299fd163d8e10c27a6e417bfa203a20bd29b6fc",
+      "size": 1245469,
       "updatedAt": "2026-11-18",
       "engine": "toonflow"
     },
@@ -232,8 +214,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/jinmingVideoNode.umd.js",
-      "sha256": "2189d712d172cfea96b9d17096ab8fc15d4cd2cbb08eeaa9490744a575b6615e",
-      "size": 1161420,
+      "sha256": "a72e5c33a345db3d7e01a99601ce734cc3dc53475bb767a66123bad7b7321c67",
+      "size": 1161302,
       "updatedAt": "2026-11-18",
       "engine": "toonflow"
     },
@@ -250,8 +232,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/mediaHistoryNode.umd.js",
-      "sha256": "bc8055c0d2ef6bbfe09e0d2386afcb68a81fc2515837cfd762bd4b2efdb18fd5",
-      "size": 233599,
+      "sha256": "0aa3b0a6f81cdf419517c39cfd048fa61e410d1826db0acf5ffa9d2905878dc0",
+      "size": 233528,
       "updatedAt": "2026-11-19",
       "engine": "toonflow"
     },
@@ -268,8 +250,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/shanmaoBatchGenerate.umd.js",
-      "sha256": "53df54bb6160f821a7d49ff1e2a3374cdce48898b5f763b0c03c8324148136bb",
-      "size": 485706,
+      "sha256": "6767105272fcf042a0eb3357a23a603dd4aecbe5852c6b08aaa0f56fde95784a",
+      "size": 485535,
       "updatedAt": "2026-11-07",
       "engine": "toonflow"
     },
@@ -286,8 +268,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/shanmaoMergeExport.umd.js",
-      "sha256": "cc01261a4cca80474a3ad2e7031eaa309f1b8461fd078dad78b5a7283b6ac0a4",
-      "size": 476713,
+      "sha256": "e9f4c1541d1b0d4287a93bd5e61f2f0cba88c6fb8611ab719259a663ce7a6be9",
+      "size": 476543,
       "updatedAt": "2026-11-07",
       "engine": "toonflow"
     },
@@ -304,8 +286,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/stickyNote.umd.js",
-      "sha256": "ccf86a604621a4a33f3ce9c9c079f10537a3803c903dc8dd2e9ca27074f85ffa",
-      "size": 159261,
+      "sha256": "0b39b481a4ba3e4f8c7ae69755e4d676ee9398793d9eec09ca4486989e1d590d",
+      "size": 159192,
       "updatedAt": "2026-11-02",
       "engine": "toonflow"
     },
@@ -322,8 +304,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/textSplit.umd.js",
-      "sha256": "b0dd1418762c663f76bfeb35be530c5ad0b86e42915e57994d0bc38d9c7dda5a",
-      "size": 166213,
+      "sha256": "14eccdf21a0e534ea1d2d6779606c2d35b12393e6338933b94a6d6083ea5bd2c",
+      "size": 166139,
       "updatedAt": "2026-11-02",
       "engine": "toonflow"
     },
@@ -340,8 +322,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/videoSequenceRunner.umd.js",
-      "sha256": "b9fe89d81d1edbf7143bc84cf9b0a3959218ba453559dcd42e8294fce16b2697",
-      "size": 490125,
+      "sha256": "4bda0644e7e8770f01d9368107b0d908bfbd955ec3944d6d6e506dfa1e120ac8",
+      "size": 490050,
       "updatedAt": "2026-11-28",
       "engine": "toonflow"
     },
@@ -358,8 +340,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/webEpisodeEditorProNode.umd.js",
-      "sha256": "227d87ef453f9021e65a1fce35f4cf0b7d174715a0ac4ac701a06ebde82a5bd4",
-      "size": 1409525,
+      "sha256": "51c8a312b402ea1b6a72b74bf98d235d2a5875ec8ca16a010a6bf72d1bf820b8",
+      "size": 1409421,
       "updatedAt": "2026-09-24",
       "engine": "toonflow"
     },
@@ -376,27 +358,28 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/wlqshipin.umd.js",
-      "sha256": "d0a917a7b9dd02c3143716dc41f40ea83d7c30432170ef0c666a04c73c3fe26c",
-      "size": 188990,
+      "sha256": "83c1548eba16808d51130bbcff79c8aa3242103c40bec74f0a9da1aaa3de0da5",
+      "size": 188924,
       "updatedAt": "2026-11-13",
       "engine": "toonflow"
     },
     {
-      "id": "tf-skill-从灵感、剧本，到分镜与视频提示词",
-      "type": "skill",
-      "name": "从灵感、剧本，到分镜与视频提示词",
-      "displayName": "漫剧一体化生成",
-      "version": "0.0.1",
-      "description": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4",
-      "descriptionZh": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4",
-      "author": "kikiki",
+      "id": "tf-node-本地comfyui视频生成",
+      "type": "node",
+      "name": "本地comfyui视频生成",
+      "displayName": "ComfyUI 本地工作流",
+      "version": "0.12.12",
+      "description": "本地ComfyUI 工作流节点插件，设置好参数，点运行可直接拉起本地comfyui自动运行。它将本地或局域网中的 ComfyUI 接入 Toonflow，让用户直接在画布中选择工作流、编写提示词、连接参考素材、调整参数并运行生成任务。可用于图片生成、图片编辑、视频生成和音频生成等场景，具体能力由导入的工作流及本地安装的模型决定。",
+      "descriptionZh": "本地ComfyUI 工作流节点插件，设置好参数，点运行可直接拉起本地comfyui自动运行。它将本地或局域网中的 ComfyUI 接入 Toonflow，让用户直接在画布中选择工作流、编写提示词、连接参考素材、调整参数并运行生成任务。可用于图片生成、图片编辑、视频生成和音频生成等场景，具体能力由导入的工作流及本地安装的模型决定。",
+      "author": "Manisen",
       "tags": [
         "Toonflow"
       ],
-      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/%E4%BB%8E%E7%81%B5%E6%84%9F%E3%80%81%E5%89%A7%E6%9C%AC%EF%BC%8C%E5%88%B0%E5%88%86%E9%95%9C%E4%B8%8E%E8%A7%86%E9%A2%91%E6%8F%90%E7%A4%BA%E8%AF%8D.zip",
-      "sha256": "0297a9383711c3ec47265ab0634f197c745ebc6cf7b8d230f026db064d610084",
-      "size": 314908,
-      "updatedAt": "2026-11-26"
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/%E6%9C%AC%E5%9C%B0comfyui%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90.umd.js",
+      "sha256": "2e8716d96ef7cd81688b1382ec02ccb150aa1e3ac0ccfe7910a9ded239a1b54f",
+      "size": 257630,
+      "updatedAt": "2026-11-11",
+      "engine": "toonflow"
     },
     {
       "id": "tf-skill-director",
@@ -789,6 +772,23 @@
       "updatedAt": "2026-10-25"
     },
     {
+      "id": "tf-skill-从灵感、剧本，到分镜与视频提示词",
+      "type": "skill",
+      "name": "从灵感、剧本，到分镜与视频提示词",
+      "displayName": "漫剧一体化生成",
+      "version": "0.0.1",
+      "description": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4",
+      "descriptionZh": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4",
+      "author": "kikiki",
+      "tags": [
+        "Toonflow"
+      ],
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/%E4%BB%8E%E7%81%B5%E6%84%9F%E3%80%81%E5%89%A7%E6%9C%AC%EF%BC%8C%E5%88%B0%E5%88%86%E9%95%9C%E4%B8%8E%E8%A7%86%E9%A2%91%E6%8F%90%E7%A4%BA%E8%AF%8D.zip",
+      "sha256": "0297a9383711c3ec47265ab0634f197c745ebc6cf7b8d230f026db064d610084",
+      "size": 314908,
+      "updatedAt": "2026-11-26"
+    },
+    {
       "id": "tf-tool-apipathPublicMedia",
       "type": "tool",
       "name": "apipathPublicMedia",
@@ -801,8 +801,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/apipathPublicMedia.tool.js",
-      "sha256": "646d0262f86b2a03e7aeaab3878bda7d235d0a743aacf6f1ee0698d22ae06fe6",
-      "size": 8583,
+      "sha256": "e7641086c227b3203427614fe1f987374dc43c6f4f054cd2d245fb20c4d6b8cb",
+      "size": 8570,
       "updatedAt": "2026-11-18",
       "engine": "toonflow"
     },
@@ -819,8 +819,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/composeCinematicPrompt.tool.js",
-      "sha256": "731e9c40bd9f936dacd3d246b25dc16df9066dcc432124159020d1844edfdc7d",
-      "size": 91947,
+      "sha256": "dc61c825d196dde6ff0c490862177a94ecf033007d5470d1f48abf3577bbd25f",
+      "size": 91935,
       "updatedAt": "2026-10-22",
       "engine": "toonflow"
     },
@@ -837,8 +837,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/deleteTool.tool.js",
-      "sha256": "fbd274d0d3130e010ea78c2dba11078a8b6059567a2a20cb49d57f933e511947",
-      "size": 49072,
+      "sha256": "3839afec354fecbaad025161a3cc1ba4f26da35744471a97d60674186bd56200",
+      "size": 49009,
       "updatedAt": "2026-10-21",
       "engine": "toonflow"
     },
@@ -855,8 +855,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/faceShield.tool.js",
-      "sha256": "1341fc352c954910a433157db6d174ed20c99a9b850dfcddf7563f01c594644e",
-      "size": 395742,
+      "sha256": "91891460f1da4b1acfc638987b0abc3c05e2cb3868f37c957cb38030c3ca5462",
+      "size": 395736,
       "updatedAt": "2026-11-11",
       "engine": "toonflow"
     },
@@ -873,8 +873,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/freeChatConnect.tool.js",
-      "sha256": "8dedabb50f79990151e9a5059fd9dbc504b11f70e646b3306a22078c6c01f47f",
-      "size": 40284,
+      "sha256": "f78170655a21c29057aa66d609c7486df35f56b41c26daf874506d9be87770bb",
+      "size": 39358,
       "updatedAt": "2026-11-27",
       "engine": "toonflow"
     },
@@ -891,8 +891,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/novelToTxt.tool.js",
-      "sha256": "ba452f1bcea0bf19b9db008b8616d312755877aa3081ebfbdec1923ba92a630c",
-      "size": 3826640,
+      "sha256": "f2c3db79bc1e66b66d3ffab7cad27aff3585caefa78309b0ea45fb795f87f247",
+      "size": 3825924,
       "updatedAt": "2026-10-03",
       "engine": "toonflow"
     },
@@ -909,8 +909,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/shotCostLedger.tool.js",
-      "sha256": "1ec2e8cfecd8402ae0b018afde307583f8e8e7719a0c74bcbe51fb1a560d11d4",
-      "size": 14989,
+      "sha256": "e03db91d9f65ec3228a62f0fdd23fae5e6192d03cf88a6ef938c8a52b032b1c8",
+      "size": 14739,
       "updatedAt": "2026-11-29",
       "engine": "toonflow"
     },
@@ -927,8 +927,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/shotReview.tool.js",
-      "sha256": "f338bc9a69e772e03af6c9c310903f466201d61ef39c6a6d205408405936ec96",
-      "size": 31185,
+      "sha256": "53c9c3f8f9eaf28f1625940ba629a805cf8b3efbea5e5df0ed2ba42e819db3e6",
+      "size": 31176,
       "updatedAt": "2026-11-25",
       "engine": "toonflow"
     },
@@ -945,8 +945,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/videoComposer.tool.js",
-      "sha256": "634d028484d90bf55bfca2969eb04c998a20d0140c11e735ef46ba6f1ec1451e",
-      "size": 56634,
+      "sha256": "75220a6d396345156ddf90c25f468f3998d72c26a252d67f899bb68da9576fde",
+      "size": 55504,
       "updatedAt": "2026-09-24",
       "engine": "toonflow"
     },
@@ -963,8 +963,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/videoUpscale.tool.js",
-      "sha256": "6fca3095adf3217feb30ef60b86cb8db9ea3a4603c677bd9c584288aadd6d26c",
-      "size": 10317,
+      "sha256": "975225790bf847a30c7660f9fe23b5ac5d1938e9cd2aa1524c1f959ebef50a55",
+      "size": 10149,
       "updatedAt": "2026-11-07",
       "engine": "toonflow"
     },
@@ -981,8 +981,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/volcengineMediaErase.tool.js",
-      "sha256": "1fff957e4edb1fbd0ddf02ecccf386c9cb3baa9109872326f4d9d1e8fe961950",
-      "size": 7553,
+      "sha256": "8973feeb024516483cc88e22a0ebeed7d5c23b645d9c7f35da0760e44270ab43",
+      "size": 7550,
       "updatedAt": "2026-12-02",
       "engine": "toonflow"
     },
@@ -999,8 +999,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/wbPortConnect.tool.js",
-      "sha256": "40625260eb0bec714057f2a324baaaf66897df5b19c513a0490d13ef1d58e07d",
-      "size": 90000,
+      "sha256": "63f0c5f1fdeca5adede154bddc0712720906e9883c7a2ce06c528d6628338b5c",
+      "size": 88828,
       "updatedAt": "2026-11-26",
       "engine": "toonflow"
     },
@@ -1017,8 +1017,8 @@
         "Toonflow"
       ],
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/workbuddyConnect.tool.js",
-      "sha256": "ca344a490d1d4cc2602d7e8e9b5d0d8654de6d97f9c653901e0b364f4af99057",
-      "size": 161473,
+      "sha256": "f57a901e347a415dc81d90e677cf49cdc4ca50330e8ccf39e9d654c7fed877e5",
+      "size": 158424,
       "updatedAt": "2026-11-28",
       "engine": "toonflow"
     },
