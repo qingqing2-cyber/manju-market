@@ -1,0 +1,137 @@
+[
+  {
+    "type": "ext",
+    "name": "extscriptEpisodes",
+    "displayName": "剧本分集编辑器"
+  },
+  {
+    "type": "node",
+    "name": "batchConnect",
+    "displayName": "批量连线"
+  },
+  {
+    "type": "node",
+    "name": "batchDownload",
+    "displayName": "批量下载"
+  },
+  {
+    "type": "node",
+    "name": "batchRun",
+    "displayName": "批量执行"
+  },
+  {
+    "type": "node",
+    "name": "characterStylingNode",
+    "displayName": "换装捏人"
+  },
+  {
+    "type": "node",
+    "name": "depthCaptureNode",
+    "displayName": "深度动作捕捉"
+  },
+  {
+    "type": "node",
+    "name": "director3dNode",
+    "displayName": "3D导演台"
+  },
+  {
+    "type": "node",
+    "name": "faceShieldNode",
+    "displayName": "人脸遮挡"
+  },
+  {
+    "type": "node",
+    "name": "jinmingAudioNode",
+    "displayName": "JinMing · 本地配音"
+  },
+  {
+    "type": "node",
+    "name": "jinmingImageNode",
+    "displayName": "JinMing · 本地生图"
+  },
+  {
+    "type": "node",
+    "name": "jinmingVideoNode",
+    "displayName": "JinMing · 导演链"
+  },
+  {
+    "type": "node",
+    "name": "mediaHistoryNode",
+    "displayName": "提交记录"
+  },
+  {
+    "type": "node",
+    "name": "shanmaoBatchGenerate",
+    "displayName": "批量生成"
+  },
+  {
+    "type": "node",
+    "name": "shanmaoMergeExport",
+    "displayName": "合并导出视频"
+  },
+  {
+    "type": "node",
+    "name": "stickyNote",
+    "displayName": "便利贴"
+  },
+  {
+    "type": "node",
+    "name": "textSplit",
+    "displayName": "段落拆分"
+  },
+  {
+    "type": "node",
+    "name": "videoSequenceRunner",
+    "displayName": "视频串行队列"
+  },
+  {
+    "type": "node",
+    "name": "webEpisodeEditorProNode",
+    "displayName": "剪辑台Pro"
+  },
+  {
+    "type": "node",
+    "name": "wlqshipin",
+    "displayName": "视频尾帧/视频结尾参考"
+  },
+  {
+    "type": "node",
+    "name": "本地comfyui视频生成",
+    "displayName": "ComfyUI 本地工作流"
+  },
+  {
+    "type": "skill",
+    "name": "shotReviewWorkflow",
+    "displayName": "短剧审片与返工工作流"
+  },
+  {
+    "type": "skill",
+    "name": "v118workflow",
+    "displayName": "外部宿主v1.1.8 旧版短剧生产工作流"
+  },
+  {
+    "type": "skill",
+    "name": "video-analysis-frames",
+    "displayName": "视频抽帧分析｜漫剧复拍镜头表"
+  },
+  {
+    "type": "tool",
+    "name": "composeCinematicPrompt",
+    "displayName": "导演之眼 · 提示词润色"
+  },
+  {
+    "type": "tool",
+    "name": "shotCostLedger",
+    "displayName": "漫剧镜头成本台账"
+  },
+  {
+    "type": "tool",
+    "name": "shotReview",
+    "displayName": "视频自动审片"
+  },
+  {
+    "type": "tool",
+    "name": "videoComposer",
+    "displayName": "视频拼接"
+  }
+]
