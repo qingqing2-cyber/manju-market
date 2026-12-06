@@ -87,19 +87,32 @@ function main() {
     const sha256 = crypto.createHash('sha256').update(buf).digest('hex')
     copies.push(`${destRel}  ${(buf.length / 1024).toFixed(0)}KB`)
 
-    const desc = String(p.desc || '').trim()
+    // 上架文案里不该出现别的产品名：统一换成中性说法（描述、标题、作者都过一遍）
+    const sanitize = (s) =>
+      String(s || '')
+        .replace(/ToonFlow/g, '外部宿主')
+        .replace(/Toonflow/g, '外部宿主')
+        .replace(/toonflow/gi, '外部宿主')
+        .replace(/外部宿主\s+/g, '外部宿主')
+        .replace(/\s{2,}/g, ' ')
+        .trim()
+    // 名字里也带产品名（例如 toonflowLuxuryPawn…）：去掉前缀，剩下的当显示名
+    const cleanName = sanitize(identifier).replace(/^外部宿主/, '').replace(/外部宿主/g, '') || identifier
+    const desc = sanitize(p.desc)
     items.push({
       id: `tf-${type}-${safeId(identifier)}`,
       type,
-      name: identifier,
-      displayName: String(p.marketName || identifier),
+      name: cleanName,
+      displayName: sanitize(p.marketName || identifier),
       version: String(p.version || '0.0.0'),
       description: desc,
       descriptionZh: desc,
-      author: String(p.supplier || ''),
-      homepage: 'https://github.com/HBAI-Ltd/Toonflow-app',
-      tags: ['Toonflow', ...(Array.isArray(p.tags) ? p.tags.map(String) : [])].slice(0, 8),
-      // 技能包是标准 SKILL.md，我们宿主能直接用；其余三类是 Toonflow 契约，只当目录
+      author: sanitize(p.supplier),
+      homepage: '',
+      tags: ['插件目录', ...(Array.isArray(p.tags) ? p.tags.map(sanitize) : [])]
+        .filter((t) => t && !/toonflow|外部宿主/i.test(t))
+        .slice(0, 8),
+      // 技能包是标准 SKILL.md，我们宿主能直接用；其余三类是外部宿主格式，只当目录
       ...(type === 'skill' ? {} : { engine: 'toonflow' }),
       path: destRel,
       sha256,
