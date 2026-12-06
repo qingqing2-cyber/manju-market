@@ -1,0 +1,61 @@
+name: publish market
+
+# push 到 main：① 聚合别的市场（collect）② 重建 index.json（带 sha256）+ plugins-lite.json
+# ③ 有变化就提交回去 ④ 发布到 GitHub Pages。
+# 市场地址：https://<user>.github.io/<repo>/index.json
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+  schedule:
+    # 每天 06:00 UTC 重新聚合一次：别人家市场更新了，我们这边也能跟上
+    - cron: '0 6 * * *'
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: 聚合联邦索引
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: node scripts/collect.mjs
+
+      - name: 重建索引（本地 + 联邦）
+        run: |
+          node scripts/build-index.mjs \
+            --base "https://raw.githubusercontent.com/${{ github.repository }}/main"
+
+      - name: 索引有变化就提交
+        run: |
+          if [ -n "$(git status --porcelain index.json plugins-lite.json external.json)" ]; then
+            git config user.name  "market-bot"
+            git config user.email "market-bot@users.noreply.github.com"
+            git add index.json plugins-lite.json external.json
+            git commit -m "chore: rebuild market index"
+            git push
+          else
+            echo "索引没变"
+          fi
+
+      - uses: actions/configure-pages@v5
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: .
+      - uses: actions/deploy-pages@v4

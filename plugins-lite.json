@@ -1,0 +1,23 @@
+{
+  "schema": 1,
+  "name": "我的插件仓库",
+  "updated": "2026-12-06",
+  "items": [
+    {
+      "id": "tool-hello",
+      "type": "tool",
+      "name": "hello",
+      "displayName": "Hello 工具",
+      "version": "1.0.0",
+      "description": "示例工具插件：装完能在插件页点开它。",
+      "author": "you",
+      "tags": [
+        "示例",
+        "工具"
+      ],
+      "url": "https://raw.githubusercontent.com/you/repo/main/plugins/hello.tool.js",
+      "sha256": "10c28a0251045420491a91447e7c11d58e575fd446b35ee82babd1c58487e3f1",
+      "size": 983
+    }
+  ]
+}
