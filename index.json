@@ -42,6 +42,25 @@
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/ext/html-preview.ext.js"
     },
     {
+      "id": "tf-node-本地comfyui视频生成",
+      "type": "node",
+      "name": "本地comfyui视频生成",
+      "displayName": "ComfyUI 本地工作流",
+      "version": "0.12.12",
+      "description": "本地ComfyUI 工作流节点插件，设置好参数，点运行可直接拉起本地comfyui自动运行。它将本地或局域网中的 ComfyUI 接入 Toonflow，让用户直接在画布中选择工作流、编写提示词、连接参考素材、调整参数并运行生成任务。可用于图片生成、图片编辑、视频生成和音频生成等场景，具体能力由导入的工作流及本地安装的模型决定。",
+      "descriptionZh": "本地ComfyUI 工作流节点插件，设置好参数，点运行可直接拉起本地comfyui自动运行。它将本地或局域网中的 ComfyUI 接入 Toonflow，让用户直接在画布中选择工作流、编写提示词、连接参考素材、调整参数并运行生成任务。可用于图片生成、图片编辑、视频生成和音频生成等场景，具体能力由导入的工作流及本地安装的模型决定。",
+      "author": "Manisen",
+      "homepage": "https://github.com/HBAI-Ltd/Toonflow-app",
+      "tags": [
+        "Toonflow"
+      ],
+      "engine": "toonflow",
+      "sha256": "fcefd86d4dc5a5335873d5f6973c2991328258a30fa6fa5b9adabb2e28963d99",
+      "size": 257651,
+      "updatedAt": "2026-11-11",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/%E6%9C%AC%E5%9C%B0comfyui%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90.umd.js"
+    },
+    {
       "id": "tf-node-batchConnect",
       "type": "node",
       "name": "batchConnect",
@@ -384,23 +403,22 @@
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/wlqshipin.umd.js"
     },
     {
-      "id": "tf-node-本地comfyui视频生成",
-      "type": "node",
-      "name": "本地comfyui视频生成",
-      "displayName": "ComfyUI 本地工作流",
-      "version": "0.12.12",
-      "description": "本地ComfyUI 工作流节点插件，设置好参数，点运行可直接拉起本地comfyui自动运行。它将本地或局域网中的 ComfyUI 接入 Toonflow，让用户直接在画布中选择工作流、编写提示词、连接参考素材、调整参数并运行生成任务。可用于图片生成、图片编辑、视频生成和音频生成等场景，具体能力由导入的工作流及本地安装的模型决定。",
-      "descriptionZh": "本地ComfyUI 工作流节点插件，设置好参数，点运行可直接拉起本地comfyui自动运行。它将本地或局域网中的 ComfyUI 接入 Toonflow，让用户直接在画布中选择工作流、编写提示词、连接参考素材、调整参数并运行生成任务。可用于图片生成、图片编辑、视频生成和音频生成等场景，具体能力由导入的工作流及本地安装的模型决定。",
-      "author": "Manisen",
+      "id": "tf-skill-从灵感-剧本-到分镜与视频提示词",
+      "type": "skill",
+      "name": "从灵感、剧本，到分镜与视频提示词",
+      "displayName": "漫剧一体化生成",
+      "version": "0.0.1",
+      "description": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4-15 秒、最多 9 张图、1900/2000 字符等是本 Skill 的默认配置，实际限制以目标工具为\n准。",
+      "descriptionZh": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4-15 秒、最多 9 张图、1900/2000 字符等是本 Skill 的默认配置，实际限制以目标工具为\n准。",
+      "author": "kikiki",
       "homepage": "https://github.com/HBAI-Ltd/Toonflow-app",
       "tags": [
         "Toonflow"
       ],
-      "engine": "toonflow",
-      "sha256": "fcefd86d4dc5a5335873d5f6973c2991328258a30fa6fa5b9adabb2e28963d99",
-      "size": 257651,
-      "updatedAt": "2026-11-11",
-      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/%E6%9C%AC%E5%9C%B0comfyui%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90.umd.js"
+      "sha256": "0297a9383711c3ec47265ab0634f197c745ebc6cf7b8d230f026db064d610084",
+      "size": 314908,
+      "updatedAt": "2026-11-26",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/%E4%BB%8E%E7%81%B5%E6%84%9F-%E5%89%A7%E6%9C%AC-%E5%88%B0%E5%88%86%E9%95%9C%E4%B8%8E%E8%A7%86%E9%A2%91%E6%8F%90%E7%A4%BA%E8%AF%8D.zip"
     },
     {
       "id": "tf-skill-director",
@@ -815,24 +833,6 @@
       "size": 69044,
       "updatedAt": "2026-10-25",
       "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/zj.zip"
-    },
-    {
-      "id": "tf-skill-从灵感、剧本，到分镜与视频提示词",
-      "type": "skill",
-      "name": "从灵感、剧本，到分镜与视频提示词",
-      "displayName": "漫剧一体化生成",
-      "version": "0.0.1",
-      "description": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4-15 秒、最多 9 张图、1900/2000 字符等是本 Skill 的默认配置，实际限制以目标工具为\n准。",
-      "descriptionZh": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4-15 秒、最多 9 张图、1900/2000 字符等是本 Skill 的默认配置，实际限制以目标工具为\n准。",
-      "author": "kikiki",
-      "homepage": "https://github.com/HBAI-Ltd/Toonflow-app",
-      "tags": [
-        "Toonflow"
-      ],
-      "sha256": "0297a9383711c3ec47265ab0634f197c745ebc6cf7b8d230f026db064d610084",
-      "size": 314908,
-      "updatedAt": "2026-11-26",
-      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/%E4%BB%8E%E7%81%B5%E6%84%9F%E3%80%81%E5%89%A7%E6%9C%AC%EF%BC%8C%E5%88%B0%E5%88%86%E9%95%9C%E4%B8%8E%E8%A7%86%E9%A2%91%E6%8F%90%E7%A4%BA%E8%AF%8D.zip"
     },
     {
       "id": "tf-tool-apipathPublicMedia",

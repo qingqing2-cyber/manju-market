@@ -1,7 +1,7 @@
 {
   "schema": 1,
   "name": "Toonflow 插件目录（导入）",
-  "generatedAt": "2026-12-06T13:57:27.866Z",
+  "generatedAt": "2026-12-06T14:05:01.676Z",
   "source": "https://github.com/HBAI-Ltd/Toonflow-app 官方市场，解析包见 E:\\AI逆向\\Toonflow-插件市场解析",
   "counts": {
     "ext": 2,
@@ -824,7 +824,7 @@
       "updatedAt": "2026-10-25"
     },
     {
-      "id": "tf-skill-从灵感、剧本，到分镜与视频提示词",
+      "id": "tf-skill-从灵感-剧本-到分镜与视频提示词",
       "type": "skill",
       "name": "从灵感、剧本，到分镜与视频提示词",
       "displayName": "漫剧一体化生成",
@@ -836,7 +836,7 @@
       "tags": [
         "Toonflow"
       ],
-      "path": "market/toonflow/skill/从灵感、剧本，到分镜与视频提示词.zip",
+      "path": "market/toonflow/skill/从灵感-剧本-到分镜与视频提示词.zip",
       "sha256": "0297a9383711c3ec47265ab0634f197c745ebc6cf7b8d230f026db064d610084",
       "size": 314908,
       "updatedAt": "2026-11-26"

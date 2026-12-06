@@ -46,6 +46,18 @@ function readJson(file) {
   return JSON.parse(fs.readFileSync(file, 'utf8').replace(/^\uFEFF/, ''))
 }
 
+/**
+ * 市场条目的 id 只允许字母数字 / 中文 / 点 / 横线（宿主 normalizeItem 的硬规则），
+ * Toonflow 有些 identifier 带「、，」这类标点，直接拼进去会被整条丢掉 —— 这里先洗一遍。
+ */
+function safeId(s) {
+  return String(s)
+    .replace(/[^\w\u4e00-\u9fa5.-]+/g, '-')
+    .replace(/-+/g, '-')
+    .replace(/^-|-$/g, '')
+    .slice(0, 48)
+}
+
 function main() {
   const manifestFile = path.join(SRC, 'market', 'manifest.json')
   if (!fs.existsSync(manifestFile)) throw new Error(`找不到 manifest：${manifestFile}`)
@@ -67,7 +79,7 @@ function main() {
       missing.push(`${type}/${identifier}：${relArtifact || '（没写 localPath）'}`)
       continue
     }
-    const destRel = `market/toonflow/${type}/${identifier}${EXT[type]}`
+    const destRel = `market/toonflow/${type}/${safeId(identifier)}${EXT[type]}`
     const destAbs = path.join(ROOT, destRel)
     fs.mkdirSync(path.dirname(destAbs), { recursive: true })
     fs.copyFileSync(absArtifact, destAbs)
@@ -77,7 +89,7 @@ function main() {
 
     const desc = String(p.desc || '').trim()
     items.push({
-      id: `tf-${type}-${identifier}`,
+      id: `tf-${type}-${safeId(identifier)}`,
       type,
       name: identifier,
       displayName: String(p.marketName || identifier),
