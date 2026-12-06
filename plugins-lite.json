@@ -15,28 +15,11 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/ext/html-preview.ext.js",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/ext/html-preview.ext.js",
       "sha256": "721ed2d41cffb08774d82e624ded092c2a793bbf3ad10973da9dcbbca812def9",
       "size": 94421,
       "updatedAt": "2026-11-30",
       "engine": "toonflow"
-    },
-    {
-      "id": "tf-skill-从灵感-剧本-到分镜与视频提示词",
-      "type": "skill",
-      "name": "从灵感、剧本，到分镜与视频提示词",
-      "displayName": "漫剧一体化生成",
-      "version": "0.0.1",
-      "description": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4",
-      "descriptionZh": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4",
-      "author": "kikiki",
-      "tags": [
-        "插件目录"
-      ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/%E4%BB%8E%E7%81%B5%E6%84%9F-%E5%89%A7%E6%9C%AC-%E5%88%B0%E5%88%86%E9%95%9C%E4%B8%8E%E8%A7%86%E9%A2%91%E6%8F%90%E7%A4%BA%E8%AF%8D.zip",
-      "sha256": "0297a9383711c3ec47265ab0634f197c745ebc6cf7b8d230f026db064d610084",
-      "size": 314908,
-      "updatedAt": "2026-11-26"
     },
     {
       "id": "tf-skill-director",
@@ -50,7 +33,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/director.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/director.zip",
       "sha256": "6ac6835b61deb0d5242944dda01b73abd5a358e17423b527e2bde4f7188120fe",
       "size": 306879,
       "updatedAt": "2026-11-26"
@@ -67,7 +50,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/djzs.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/djzs.zip",
       "sha256": "222b718023450f60af6e986de632ce4be191ad40fe6bc718ca1b969ca3f31f33",
       "size": 157311,
       "updatedAt": "2026-11-26"
@@ -84,7 +67,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/Dyeven-H3-storyboard.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/Dyeven-H3-storyboard.zip",
       "sha256": "182f21e484f11e7208b3bc4898381cb8ee12ecab18df7950b63cb6fdd7884db1",
       "size": 19445,
       "updatedAt": "2026-12-02"
@@ -101,7 +84,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/foodAestheticShortFilm.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/foodAestheticShortFilm.zip",
       "sha256": "57fc953a4be6234ad6a60ad8885cecfd8b5b18df301239f63596082a2a9ccd49",
       "size": 3516,
       "updatedAt": "2026-09-28"
@@ -118,7 +101,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/fuyaovip.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/fuyaovip.zip",
       "sha256": "d1f829b8dc57da07e43a3dddb6ca0b1dea7cc67a5b1db54289bc7af642648d52",
       "size": 735796,
       "updatedAt": "2026-10-26"
@@ -134,7 +117,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/higgsfieldMovie.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/higgsfieldMovie.zip",
       "sha256": "ed47573048d1db08aa9edf2ea85c4747dd516bade69c492b785b90758a101db8",
       "size": 886910,
       "updatedAt": "2026-11-03"
@@ -151,7 +134,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/impactframestudio.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/impactframestudio.zip",
       "sha256": "e80f259574ec952ba6ae2c814906b5f9cb06f2f0028c711095923123551f3e5a",
       "size": 37008,
       "updatedAt": "2026-11-02"
@@ -168,7 +151,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/jb.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/jb.zip",
       "sha256": "459f9763bef5dc1596bc7099a1f0b1ff144f04385c1020d07ff3985266c74b7c",
       "size": 141231,
       "updatedAt": "2026-10-25"
@@ -185,7 +168,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/kocvideo.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/kocvideo.zip",
       "sha256": "6796da4fe79910286c4203c304580e06906c4a59d6d88e744eef2ece239561cc",
       "size": 24496,
       "updatedAt": "2026-10-09"
@@ -202,7 +185,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/leos-six-department-directing-team-skill-v1.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/leos-six-department-directing-team-skill-v1.zip",
       "sha256": "49acd16b6a55b38d64b74622769401189c0d8a358ff4c5f667f4efa1b90b79bc",
       "size": 72891,
       "updatedAt": "2026-11-12"
@@ -219,7 +202,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/ll.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/ll.zip",
       "sha256": "e737f752d2f4205086c5388cd82b87dddf53e8383866df633576347c48d75c4c",
       "size": 64074,
       "updatedAt": "2026-10-25"
@@ -236,7 +219,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/manjulaoliskill.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/manjulaoliskill.zip",
       "sha256": "3ad6938dd3a5a085ae0c169ca51a16cd7b0251b3c76c8fae3b5083adfac2d369",
       "size": 5444297,
       "updatedAt": "2026-11-08"
@@ -253,7 +236,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/minimaxh3PromptWritingOptimizationInspection.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/minimaxh3PromptWritingOptimizationInspection.zip",
       "sha256": "246f07216207aded5cfc746dcd40c34b074df82ab722657257afab24a985b02d",
       "size": 37877,
       "updatedAt": "2026-10-02"
@@ -270,7 +253,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/mp.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/mp.zip",
       "sha256": "401b701a8790d3d8fcf2f58e9902f77ab8832c2b2200cc5db844e86265560416",
       "size": 15421,
       "updatedAt": "2026-10-20"
@@ -287,7 +270,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/nggaigc.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/nggaigc.zip",
       "sha256": "964f75f9d602ace6f1f0f7bf4b61755f096b586ac8fd03be639000b2018f13f1",
       "size": 280601,
       "updatedAt": "2026-10-22"
@@ -304,7 +287,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/sc.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/sc.zip",
       "sha256": "8de87399a14df5f7a387a7dbb2be8b8a17c4a90b411b5b5a97cab9f40882d1f6",
       "size": 43920,
       "updatedAt": "2026-10-25"
@@ -321,7 +304,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/shortdramafactory.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/shortdramafactory.zip",
       "sha256": "6f983e4203b083beceae8d6b1b5bac2d9a4a7f48c652b8cf8ddf65a0aac39259",
       "size": 24462,
       "updatedAt": "2026-10-18"
@@ -338,7 +321,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/ss.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/ss.zip",
       "sha256": "a5d2805e028bfcb9eba7c06339cba4757b8eee3528f691478a57811381b66117",
       "size": 91117,
       "updatedAt": "2026-10-25"
@@ -355,7 +338,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/toonflowLuxuryPawnRecoveryComicDrama.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/toonflowLuxuryPawnRecoveryComicDrama.zip",
       "sha256": "3359ba13fe385b8b798ea25f77793683c59c57e98bb14599433e7adca9389718",
       "size": 7909,
       "updatedAt": "2026-09-28"
@@ -372,10 +355,27 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/skill/zj.zip",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/zj.zip",
       "sha256": "b43a2ef8ba85ba41dcf858e29d116ba3bb8d01ef77274d3a095c5fefe2f6ce34",
       "size": 69044,
       "updatedAt": "2026-10-25"
+    },
+    {
+      "id": "tf-skill-从灵感-剧本-到分镜与视频提示词",
+      "type": "skill",
+      "name": "从灵感、剧本，到分镜与视频提示词",
+      "displayName": "漫剧一体化生成",
+      "version": "0.0.1",
+      "description": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4",
+      "descriptionZh": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4",
+      "author": "kikiki",
+      "tags": [
+        "插件目录"
+      ],
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/%E4%BB%8E%E7%81%B5%E6%84%9F-%E5%89%A7%E6%9C%AC-%E5%88%B0%E5%88%86%E9%95%9C%E4%B8%8E%E8%A7%86%E9%A2%91%E6%8F%90%E7%A4%BA%E8%AF%8D.zip",
+      "sha256": "0297a9383711c3ec47265ab0634f197c745ebc6cf7b8d230f026db064d610084",
+      "size": 314908,
+      "updatedAt": "2026-11-26"
     },
     {
       "id": "tf-tool-apipathPublicMedia",
@@ -389,7 +389,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/tool/apipathPublicMedia.tool.js",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/apipathPublicMedia.tool.js",
       "sha256": "e7641086c227b3203427614fe1f987374dc43c6f4f054cd2d245fb20c4d6b8cb",
       "size": 8570,
       "updatedAt": "2026-11-18",
@@ -407,7 +407,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/tool/deleteTool.tool.js",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/deleteTool.tool.js",
       "sha256": "3839afec354fecbaad025161a3cc1ba4f26da35744471a97d60674186bd56200",
       "size": 49009,
       "updatedAt": "2026-10-21",
@@ -425,7 +425,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/tool/faceShield.tool.js",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/faceShield.tool.js",
       "sha256": "91891460f1da4b1acfc638987b0abc3c05e2cb3868f37c957cb38030c3ca5462",
       "size": 395736,
       "updatedAt": "2026-11-11",
@@ -443,7 +443,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/tool/freeChatConnect.tool.js",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/freeChatConnect.tool.js",
       "sha256": "f78170655a21c29057aa66d609c7486df35f56b41c26daf874506d9be87770bb",
       "size": 39358,
       "updatedAt": "2026-11-27",
@@ -461,7 +461,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/tool/novelToTxt.tool.js",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/novelToTxt.tool.js",
       "sha256": "f2c3db79bc1e66b66d3ffab7cad27aff3585caefa78309b0ea45fb795f87f247",
       "size": 3825924,
       "updatedAt": "2026-10-03",
@@ -479,7 +479,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/tool/videoUpscale.tool.js",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/videoUpscale.tool.js",
       "sha256": "975225790bf847a30c7660f9fe23b5ac5d1938e9cd2aa1524c1f959ebef50a55",
       "size": 10149,
       "updatedAt": "2026-11-07",
@@ -497,7 +497,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/tool/volcengineMediaErase.tool.js",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/volcengineMediaErase.tool.js",
       "sha256": "8973feeb024516483cc88e22a0ebeed7d5c23b645d9c7f35da0760e44270ab43",
       "size": 7550,
       "updatedAt": "2026-12-02",
@@ -515,7 +515,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/tool/wbPortConnect.tool.js",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/wbPortConnect.tool.js",
       "sha256": "63f0c5f1fdeca5adede154bddc0712720906e9883c7a2ce06c528d6628338b5c",
       "size": 88828,
       "updatedAt": "2026-11-26",
@@ -533,7 +533,7 @@
       "tags": [
         "插件目录"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/market/toonflow/tool/workbuddyConnect.tool.js",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/tool/workbuddyConnect.tool.js",
       "sha256": "f57a901e347a415dc81d90e677cf49cdc4ca50330e8ccf39e9d654c7fed877e5",
       "size": 158424,
       "updatedAt": "2026-11-28",
@@ -551,7 +551,7 @@
         "示例",
         "工具"
       ],
-      "url": "https://qingqing2-cyber.github.io/manju-market/main/plugins/hello.tool.js",
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/plugins/hello.tool.js",
       "sha256": "10c28a0251045420491a91447e7c11d58e575fd446b35ee82babd1c58487e3f1",
       "size": 983
     }
