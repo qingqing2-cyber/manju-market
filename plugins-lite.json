@@ -40,6 +40,24 @@
       "engine": "toonflow"
     },
     {
+      "id": "tf-node-本地comfyui视频生成",
+      "type": "node",
+      "name": "本地comfyui视频生成",
+      "displayName": "ComfyUI 本地工作流",
+      "version": "0.12.12",
+      "description": "本地ComfyUI 工作流节点插件，设置好参数，点运行可直接拉起本地comfyui自动运行。它将本地或局域网中的 ComfyUI 接入 Toonflow，让用户直接在画布中选择工作流、编写提示词、连接参考素材、调整参数并运行生成任务。可用于图片生成、图片编辑、视频生成和音频生成等场景，具体能力由导入的工作流及本地安装的模型决定。",
+      "descriptionZh": "本地ComfyUI 工作流节点插件，设置好参数，点运行可直接拉起本地comfyui自动运行。它将本地或局域网中的 ComfyUI 接入 Toonflow，让用户直接在画布中选择工作流、编写提示词、连接参考素材、调整参数并运行生成任务。可用于图片生成、图片编辑、视频生成和音频生成等场景，具体能力由导入的工作流及本地安装的模型决定。",
+      "author": "Manisen",
+      "tags": [
+        "Toonflow"
+      ],
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/%E6%9C%AC%E5%9C%B0comfyui%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90.umd.js",
+      "sha256": "fcefd86d4dc5a5335873d5f6973c2991328258a30fa6fa5b9adabb2e28963d99",
+      "size": 257651,
+      "updatedAt": "2026-11-11",
+      "engine": "toonflow"
+    },
+    {
       "id": "tf-node-batchConnect",
       "type": "node",
       "name": "batchConnect",
@@ -364,22 +382,21 @@
       "engine": "toonflow"
     },
     {
-      "id": "tf-node-本地comfyui视频生成",
-      "type": "node",
-      "name": "本地comfyui视频生成",
-      "displayName": "ComfyUI 本地工作流",
-      "version": "0.12.12",
-      "description": "本地ComfyUI 工作流节点插件，设置好参数，点运行可直接拉起本地comfyui自动运行。它将本地或局域网中的 ComfyUI 接入 Toonflow，让用户直接在画布中选择工作流、编写提示词、连接参考素材、调整参数并运行生成任务。可用于图片生成、图片编辑、视频生成和音频生成等场景，具体能力由导入的工作流及本地安装的模型决定。",
-      "descriptionZh": "本地ComfyUI 工作流节点插件，设置好参数，点运行可直接拉起本地comfyui自动运行。它将本地或局域网中的 ComfyUI 接入 Toonflow，让用户直接在画布中选择工作流、编写提示词、连接参考素材、调整参数并运行生成任务。可用于图片生成、图片编辑、视频生成和音频生成等场景，具体能力由导入的工作流及本地安装的模型决定。",
-      "author": "Manisen",
+      "id": "tf-skill-从灵感、剧本，到分镜与视频提示词",
+      "type": "skill",
+      "name": "从灵感、剧本，到分镜与视频提示词",
+      "displayName": "漫剧一体化生成",
+      "version": "0.0.1",
+      "description": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4",
+      "descriptionZh": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4",
+      "author": "kikiki",
       "tags": [
         "Toonflow"
       ],
-      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/node/%E6%9C%AC%E5%9C%B0comfyui%E8%A7%86%E9%A2%91%E7%94%9F%E6%88%90.umd.js",
-      "sha256": "2e8716d96ef7cd81688b1382ec02ccb150aa1e3ac0ccfe7910a9ded239a1b54f",
-      "size": 257630,
-      "updatedAt": "2026-11-11",
-      "engine": "toonflow"
+      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/%E4%BB%8E%E7%81%B5%E6%84%9F%E3%80%81%E5%89%A7%E6%9C%AC%EF%BC%8C%E5%88%B0%E5%88%86%E9%95%9C%E4%B8%8E%E8%A7%86%E9%A2%91%E6%8F%90%E7%A4%BA%E8%AF%8D.zip",
+      "sha256": "0297a9383711c3ec47265ab0634f197c745ebc6cf7b8d230f026db064d610084",
+      "size": 314908,
+      "updatedAt": "2026-11-26"
     },
     {
       "id": "tf-skill-director",
@@ -770,23 +787,6 @@
       "sha256": "b43a2ef8ba85ba41dcf858e29d116ba3bb8d01ef77274d3a095c5fefe2f6ce34",
       "size": 69044,
       "updatedAt": "2026-10-25"
-    },
-    {
-      "id": "tf-skill-从灵感、剧本，到分镜与视频提示词",
-      "type": "skill",
-      "name": "从灵感、剧本，到分镜与视频提示词",
-      "displayName": "漫剧一体化生成",
-      "version": "0.0.1",
-      "description": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4",
-      "descriptionZh": "简单任务直接给结果：只改一句台词、一个镜头或一个提示词时，无需先建立完整项目档案。\n• 完整项目保留全流程：故事开发、剧本写作、会诊、台词精修、资产、分镜、视频提示词和后期声音均可使用。\n• 材料齐全直接执行：已明确的需求不再重复确认；只有影响核心结果的缺项才追问。\n• 无图也能写提示词：没有参考图时使用文字描述，不编造图片编号。\n• 默认参数是工作配置：4",
-      "author": "kikiki",
-      "tags": [
-        "Toonflow"
-      ],
-      "url": "https://raw.githubusercontent.com/qingqing2-cyber/manju-market/main/market/toonflow/skill/%E4%BB%8E%E7%81%B5%E6%84%9F%E3%80%81%E5%89%A7%E6%9C%AC%EF%BC%8C%E5%88%B0%E5%88%86%E9%95%9C%E4%B8%8E%E8%A7%86%E9%A2%91%E6%8F%90%E7%A4%BA%E8%AF%8D.zip",
-      "sha256": "0297a9383711c3ec47265ab0634f197c745ebc6cf7b8d230f026db064d610084",
-      "size": 314908,
-      "updatedAt": "2026-11-26"
     },
     {
       "id": "tf-tool-apipathPublicMedia",
